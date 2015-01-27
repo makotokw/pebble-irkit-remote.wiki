@@ -5,7 +5,7 @@ Configurationの設定
 
 1. Configurationファイルをjson形式で公開する
  * Dropboxなどのストレージサービスの[公開リンク](https://www.dropbox.com/ja/help/16)が利用できます
-1. watchappのSettingsよりの上記URLを設定する
+1. watchappのSettingsより上記URLを設定する
 
 ## configuration.json
 
