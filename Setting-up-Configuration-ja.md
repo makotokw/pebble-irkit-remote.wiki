@@ -27,6 +27,7 @@ Configurationの設定
 * ``commands`` {Array} は ``name``(名前) と ``message``(赤外線信号) を属性に持つオブジェクトの配列です
  * ``name`` {string} は 32 Byte 制限の文字列です
  * ``message`` {string} は IRKit Device HTTP APIの[GET /messages](http://getirkit.com/#get-/messages)などで取得可能な文字列です、``"``を``\"``にエンコードしてください
+ * ``commands`` 配列には32個まで設定できます
 
 次のようなオプションもあります。
 
