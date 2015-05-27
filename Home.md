@@ -1,4 +1,4 @@
-Pebble To IRKit
+IRKit Remote
 ================
 
 ## Setting up Configuration
