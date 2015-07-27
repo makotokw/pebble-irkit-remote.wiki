@@ -3,7 +3,8 @@ Configurationの設定
 
 設定は以下の流れになります。
 
-1. Configurationファイルをjson形式で公開する
+1. Configuration.jsonファイルを作成する
+1. Configuration.jsonファイルをインターネット上に公開する
  * Dropboxなどのストレージサービスの[公開リンク](https://www.dropbox.com/ja/help/16)が利用できます
 1. watchappのSettingsより上記URLを設定する
 
@@ -24,10 +25,9 @@ Configurationの設定
 ```
 
 * ``clientKey``{string}, ``deviceId``{string} は [IRKit Internet HTTP API](http://getirkit.com/#IRKit-Internet-API) の手順に従って取得できる文字列です
-* ``commands`` {Array} は ``name``(名前) と ``message``(赤外線信号) を属性に持つオブジェクトの配列です
+* ``commands`` {Array} は ``name``(名前) と ``message``(赤外線信号) を属性に持つオブジェクトの配列で、最大32個持つことができます
  * ``name`` {string} は 32 Byte 制限の文字列です
  * ``message`` {string} は IRKit Device HTTP APIの[GET /messages](http://getirkit.com/#get-/messages)などで取得可能な文字列です、``"``を``\"``にエンコードしてください
- * ``commands`` 配列には32個まで設定できます
 
 次のようなオプションもあります。
 
